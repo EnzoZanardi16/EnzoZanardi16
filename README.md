@@ -87,6 +87,6 @@ Projeto Web sobre ondas eletromagnéticas.
 
 ---
 
-\<div align="center">
+<div align="center">
 
-\</div>
+</div>
