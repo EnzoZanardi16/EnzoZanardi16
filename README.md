@@ -61,9 +61,9 @@ Olá! Sou estudante de **Sistemas de Informação na FIPP/Unoeste**, interessado
 
 Projeto colaborativo voltado à aprendizagem, desenvolvido com tecnologias Web e Python.
 
-### 🔹 [Contador C.O.S](https://github.com/EnzoZanardi16/Contador-C.O.S)
+### 🔹 [Azulejaria](https://github.com/EnzoZanardi16/Azulejaria)
 
-Aplicação desenvolvida com PHP e MySQL.
+Aplicação desenvolvida com PHP, MySQL e Apache.
 
 ### 🔹 [API Revista](https://github.com/EnzoZanardi16/Api_revista)
 
