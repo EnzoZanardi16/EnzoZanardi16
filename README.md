@@ -1,6 +1,6 @@
 # 🔴 ENZO ZANARDI | Developer Profile
 
-\<div align="center">
+<div align="center">
 
 # `Hello, World!` 👋
 
@@ -8,25 +8,25 @@
 
 `SYSTEM ONLINE` // `BUILDING THE FUTURE`
 
-\</div>
+</div>
 
 ---
 
-## 👨‍💻 About Me
+## Sobre mim
 
 Olá! Sou estudante de **Sistemas de Informação na FIPP/Unoeste**, interessado em desenvolvimento de software e tecnologia.
 
-- 🎓 Graduando em Sistemas de Informação.
-- 💻 Interesse em desenvolvimento Back-End.
-- 🗄️ Estudando bancos de dados e desenvolvimento de APIs.
-- 🐧 Usuário Linux (Debian).
-- 🚀 Sempre explorando novas tecnologias e desenvolvendo projetos.
+- Cursando em Sistemas de Informação.
+- Interesse em desenvolvimento Back-End.
+- Estudando bancos de dados e desenvolvimento de APIs.
+- Usuário Linux (Debian).
+- Sempre explorando novas tecnologias e desenvolvendo projetos.
 
 ---
 
-## ⚙️ Tech Stack
+## Tech Stack
 
-### Languages
+### Linguagens
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -45,7 +45,7 @@ Olá! Sou estudante de **Sistemas de Informação na FIPP/Unoeste**, interessado
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-### Tools & Environment
+### Ferramentas e Ambientes
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
@@ -55,7 +55,7 @@ Olá! Sou estudante de **Sistemas de Informação na FIPP/Unoeste**, interessado
 
 ---
 
-## 📂 Featured Projects
+## 📂 Projetos
 
 ### 🔹 [AprendiZap](https://github.com/EnzoZanardi16/AprendiZap-)
 
@@ -75,7 +75,7 @@ Projeto Web sobre ondas eletromagnéticas.
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Estatisticas
 
 <div align="center">
 
@@ -88,9 +88,5 @@ Projeto Web sobre ondas eletromagnéticas.
 ---
 
 \<div align="center">
-
-### `root@enzo:~$`
-
-**Always learning. Always building.**
 
 \</div>
